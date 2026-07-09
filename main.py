@@ -7,6 +7,7 @@ from auth import verify_admin_token
 
 app = FastAPI(title="KmerCompare API", version="1.0.0")
 
+app.mount("/static", StaticFiles(directory="."), name="static")
 # --- 1. CONFIGURATION DE LA SÉCURITÉ (CORS) ---
 # En production sur Render, l'API n'acceptera que les requêtes venant de ton site
 ALLOWED_HOSTS = os.getenv("ALLOWED_HOSTS", "*").split(",")
