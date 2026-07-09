@@ -3,6 +3,7 @@ from typing import List, Optional
 from pydantic import BaseModel
 from fastapi import FastAPI, Depends, HTTPException, status
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 from auth import verify_admin_token
 
 app = FastAPI(title="KmerCompare API", version="1.0.0")
