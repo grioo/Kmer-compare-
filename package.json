@@ -2,11 +2,12 @@
   "name": "kmer-compare-frontend",
   "version": "1.0.0",
   "private": true,
-  "scripts": {
+    "scripts": {
     "dev": "next dev",
-    ""build": "echo 'No build step required'",
-    "start": "next start"
+    "build": "echo 'No build step required'",
+    "start": "echo 'No start step required'"
   },
+  
   "dependencies": {
     "next": "latest",
     "react": "latest",
